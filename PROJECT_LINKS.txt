@@ -1,0 +1,27 @@
+PROJECT LIVE LINKS — NIRESH B.
+
+SkillPath AI
+Live: https://skillpath-mauve.vercel.app/#/profile
+GitHub: https://github.com/NIRESH951/skillpath
+
+RoadIQ
+Live: https://roadiq-code.vercel.app/
+GitHub: https://github.com/NIRESH951/roadiq
+
+IntelliPDF
+Live: https://intellipdf-three.vercel.app/
+
+ScamShield — TrustFence
+Live frontend: https://frontend-beryl-xi-vcnnpwzpgs.vercel.app/
+GitHub: https://github.com/NIRESH951/ScamShield-TrustFence
+Offline demo: demos/ScamShield_TrustFence_Offline_Demo.html#/chat
+
+SmartStudy
+Live: https://smartstudy-kzrw.vercel.app/login
+GitHub: https://github.com/NIRESH951/smartstudy
+
+EduPredict
+Live: https://edupredict-demo.streamlit.app/
+GitHub: https://github.com/NIRESH951/edupredict
+
+The three requested project buttons are prominent red OPEN LIVE buttons beside their project titles. URLs are included exactly as provided by the portfolio owner; this package verifies file/link presence, not service uptime.

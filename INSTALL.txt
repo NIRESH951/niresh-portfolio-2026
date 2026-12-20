@@ -1,0 +1,38 @@
+NIRESH B. — AI / ML PORTFOLIO 2026 — V7
+
+DESIGN
+This is an original graphic-editorial redesign using the Behance reference as inspiration for bold typography, poster-like composition, high-contrast layouts and visual storytelling. It does not embed or reproduce the Behance creator's original artwork.
+Reference: https://www.behance.net/gallery/252076827/GRAPHIC-DESIGN-PORTFOLIO-2026
+
+LOCAL PREVIEW
+1. Extract the ZIP into a new folder.
+2. Open PowerShell in the extracted folder (the folder containing index.html).
+3. Run: python -m http.server 8020 --bind 127.0.0.1
+4. Open: http://127.0.0.1:8020/
+5. Press Ctrl+F5 once if Chrome has cached an older page.
+6. Press Ctrl+C in PowerShell to stop the server.
+
+REQUESTED LIVE PROJECT BUTTONS
+- IntelliPDF: https://intellipdf-three.vercel.app/
+- ScamShield: https://frontend-beryl-xi-vcnnpwzpgs.vercel.app/
+- EduPredict: https://edupredict-demo.streamlit.app/
+
+Each project has a prominent red OPEN LIVE button next to its title. These are normal HTML links that open in a new tab and do not rely on animation JavaScript for visibility.
+
+PACKAGE CONTENTS
+- index.html
+- assets/niresh-profile.webp and assets/niresh-avatar.webp
+- demos/ScamShield_TrustFence_Offline_Demo.html
+- setup and project-link notes
+
+PUBLIC HOSTING
+A local preview does not update your public website. Upload/deploy all ZIP contents to the root of your current static hosting project, preserving index.html, assets/ and demos/. Clear the host/CDN cache if the previous page remains visible.
+
+NOTES
+- The ScamShield offline demo is kept in demos/.
+- The resume link expects assets/Niresh_B_Resume.pdf. Add that file if it is not already included.
+- This package check verifies file structure, scripts, and link destinations; it does not guarantee that the remote project services are online.
+
+
+V7 PROJECT BRANDING
+Six original vector SVG logos are included in assets/project-logos/ and are displayed beside the matching project names. Project headings, descriptions, tags and action labels use a larger, more legible type scale.

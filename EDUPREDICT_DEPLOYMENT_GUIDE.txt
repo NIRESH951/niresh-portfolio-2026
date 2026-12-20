@@ -1,0 +1,11 @@
+EDUPREDICT — LIVE PROJECT LINK
+
+Live app URL supplied by the portfolio owner:
+https://edupredict-demo.streamlit.app/
+
+GitHub repository:
+https://github.com/NIRESH951/edupredict
+
+The EduPredict project card in index.html links directly to the live app URL above and to the GitHub source repository.
+
+Note: this package checks that the link is present in the portfolio files. It does not independently verify Streamlit service availability.

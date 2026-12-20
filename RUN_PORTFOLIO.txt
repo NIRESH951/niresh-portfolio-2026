@@ -1,0 +1,24 @@
+NIRESH B. PORTFOLIO — V7 RUN-READY
+
+EASIEST LOCAL RUN
+1. Extract the entire ZIP into a NEW folder. Do not merge it with an older portfolio folder.
+2. Open the extracted folder.
+3. Double-click START_PORTFOLIO.bat.
+4. It starts the server from this exact folder, disables browser caching, and opens the page automatically.
+5. Keep the black PowerShell/Command window open while using the portfolio.
+6. Press Ctrl+C in that window to stop the server.
+
+EXPECTED DESIGN
+- Light cream first row (SkillPath AI, RoadIQ, IntelliPDF)
+- Dark second row (ScamShield, SmartStudy, EduPredict)
+- Six project logos and enlarged typography
+- Red OPEN LIVE buttons for IntelliPDF, ScamShield and EduPredict
+
+MANUAL RUN (alternative)
+Open PowerShell in the folder containing index.html and run:
+  py -3 serve_portfolio.py
+or:
+  python serve_portfolio.py
+
+PUBLIC HOSTING
+The local launcher does not update the public website. To update a public static host, deploy ALL contents of this extracted folder, keeping index.html at the publish root and preserving assets/ and demos/. Do not upload only a nested folder or an old index.html. After deploying, trigger a fresh deployment and purge the host/CDN cache if it still shows the old page.

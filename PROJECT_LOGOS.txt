@@ -1,0 +1,11 @@
+NIRESH B. PORTFOLIO — PROJECT LOGO SET (V7)
+
+Six custom vector logos are included in assets/project-logos/:
+- skillpath-ai.svg — branching path / career roadmap
+- roadiq.svg — road lanes / detection pin
+- intellipdf.svg — intelligent document / summary sparkle
+- scamshield-trustfence.svg — security shield / verification check
+- smartstudy.svg — open book / connected learning
+- edupredict.svg — graduation cap / rising academic results
+
+The logos are original SVG artwork, scale cleanly at any screen density, and can be reused separately in project READMEs or app headers. The portfolio uses the same six vector files beside each project title.
