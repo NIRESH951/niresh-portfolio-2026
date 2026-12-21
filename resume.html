@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Resume of Niresh B. — AI/ML and Software Engineering.">
+  <title>Niresh B. — Resume</title>
+  <style>
+    :root{--ink:#17191d;--muted:#56606d;--line:#dfe3e8;--red:#d51f2b;--paper:#fff;--soft:#f5f6f8}
+    *{box-sizing:border-box}
+    body{margin:0;background:#f1f3f5;color:var(--ink);font:15px/1.58 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    .toolbar{max-width:930px;margin:24px auto 12px;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:0 24px}
+    .toolbar a,.toolbar button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;text-decoration:none;font:700 12px inherit;cursor:pointer}
+    .toolbar button{background:var(--red);border-color:var(--red);color:#fff}
+    .sheet{max-width:930px;margin:0 auto 32px;background:var(--paper);padding:48px 58px;box-shadow:0 14px 40px rgba(20,28,40,.09)}
+    header{display:flex;justify-content:space-between;gap:24px;border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:24px}
+    h1{font-size:34px;line-height:1.05;letter-spacing:-.045em;margin:0 0 6px}
+    .role{font-weight:700;color:var(--red);font-size:14px}
+    .contact{font-size:12px;color:var(--muted);text-align:right;line-height:1.9}
+    .contact a{color:inherit;text-decoration:none}
+    h2{font-size:14px;text-transform:uppercase;letter-spacing:.12em;margin:25px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+    h3{font-size:14px;margin:0 0 3px;line-height:1.35}
+    p{margin:4px 0;color:var(--muted);font-size:13px}
+    .entry{margin:0 0 12px}
+    .meta{font-size:12px;color:var(--red);font-weight:700;margin-bottom:3px}
+    .skills{display:grid;grid-template-columns:130px 1fr;gap:5px 12px;font-size:13px}
+    .skills strong{color:var(--ink)}
+    ul{margin:5px 0 0 18px;padding:0;color:var(--muted);font-size:13px}
+    li{margin:3px 0}
+    .project{margin-bottom:11px}
+    .project h3 span{font-weight:500;color:var(--muted)}
+    .pill{display:inline-block;background:var(--soft);padding:3px 7px;margin:3px 4px 0 0;font-size:11px;color:#3d4651}
+    @media(max-width:650px){.toolbar{padding:0 14px}.sheet{margin:0 8px 20px;padding:28px 22px}header{display:block}.contact{text-align:left;margin-top:12px}h1{font-size:30px}.skills{grid-template-columns:1fr;gap:2px}.skills strong{margin-top:7px}}
+    @media print{body{background:#fff}.toolbar{display:none}.sheet{max-width:none;margin:0;padding:14mm 15mm;box-shadow:none}a{color:inherit}.entry,.project{break-inside:avoid}h2{break-after:avoid}@page{size:A4;margin:0}}
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html">← Back to portfolio</a>
+    <button type="button" onclick="window.print()">Print / Save as PDF ↗</button>
+  </div>
+  <main class="sheet">
+    <header>
+      <div>
+        <h1>Niresh B.</h1>
+        <div class="role">AI / ML Developer · Software Engineering</div>
+      </div>
+      <div class="contact">
+        Coimbatore, Tamil Nadu, India<br>
+        <a href="mailto:nireshb19@gmail.com">nireshb19@gmail.com</a><br>
+        <a href="https://www.linkedin.com/in/niresh-b-2a5998394/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+        <a href="https://github.com/NIRESH951" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional summary</h2>
+      <p>Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning. Builds practical software and AI applications across machine learning, NLP, computer vision and data-driven systems, with project experience spanning career guidance, document intelligence, academic prediction and trust-signal analysis.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <h3>B.E. Computer Science and Engineering (Artificial Intelligence and Machine Learning)</h3>
+        <div class="meta">Kathir College of Engineering · Coimbatore</div>
+        <p>Reported CGPA: 8.02 through Semester 4</p>
+        <p>Class 12: 81% · Class 10: 94%</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical skills</h2>
+      <div class="skills">
+        <strong>Programming</strong><span>Python, Java, C, SQL</span>
+        <strong>AI / ML</strong><span>Machine Learning, NLP, Computer Vision, TF-IDF, RAG</span>
+        <strong>Frameworks & tools</strong><span>React, FastAPI, Streamlit, Git</span>
+        <strong>Core strengths</strong><span>Problem analysis, prototyping, application development and iterative testing</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected projects</h2>
+      <div class="project">
+        <h3>SkillPath AI <span>· AI career guidance platform</span></h3>
+        <p>Browser-based career guidance platform comparing current skills with a target career and generating adaptive learning roadmaps using six specialist AI agents and an orchestrator.</p>
+        <p><a href="https://skillpath-mauve.vercel.app/#/profile">Live project</a> · <a href="https://github.com/NIRESH951/skillpath">GitHub</a></p>
+      </div>
+      <div class="project">
+        <h3>RoadIQ <span>· Computer vision and road safety</span></h3>
+        <p>Road-condition intelligence concept for detecting potholes and cracks, estimating severity and supporting inspection prioritisation.</p>
+        <p><a href="https://roadiq-code.vercel.app/">Live project</a> · <a href="https://github.com/NIRESH951/roadiq">GitHub</a></p>
+      </div>
+      <div class="project">
+        <h3>IntelliPDF <span>· NLP document summarisation</span></h3>
+        <p>Document summarisation tool designed to make lengthy study material easier to understand, review and revise using NLP and transformer-based methods.</p>
+        <p><a href="https://intellipdf-three.vercel.app/">Live project</a></p>
+      </div>
+      <div class="project">
+        <h3>ScamShield — TrustFence <span>· Trust and safety hackathon prototype</span></h3>
+        <p>Opportunity-risk review concept using OCR-assisted extraction and a local Llama model, with trust signals to communicate suspicious indicators. KAHE Hackspora 2.0 team achieved Round 1 runner-up.</p>
+        <p><a href="https://frontend-beryl-xi-vcnnpwzpgs.vercel.app/">Live project</a> · <a href="https://github.com/NIRESH951/ScamShield-TrustFence">GitHub</a></p>
+      </div>
+      <div class="project">
+        <h3>SmartStudy <span>· Adaptive study planner</span></h3>
+        <p>Full-stack study planner with weak-topic identification, revision scheduling, exam-readiness estimates and learning analytics.</p>
+        <p><a href="https://smartstudy-kzrw.vercel.app/login">Live project</a> · <a href="https://github.com/NIRESH951/smartstudy">GitHub</a></p>
+      </div>
+      <div class="project">
+        <h3>EduPredict <span>· Academic performance prediction</span></h3>
+        <p>Streamlit decision-support application using machine learning to predict marks and academic-risk bands, identify weak subjects and generate PDF reports.</p>
+        <p><a href="https://edupredict-demo.streamlit.app/">Live project</a> · <a href="https://github.com/NIRESH951/edupredict">GitHub</a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="entry">
+        <h3>Java Programming Intern · InternPe</h3>
+        <div class="meta">Online internship</div>
+        <p>Completed practical Java programming exercises and strengthened understanding of object-oriented programming fundamentals.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Hackathons, certifications & achievements</h2>
+      <ul>
+        <li><strong>KAHE Hackspora 2.0:</strong> ScamShield team — Round 1 runner-up recognition.</li>
+        <li><strong>VIT Vellore Sensora 2.0:</strong> Participated with a Road Pothole Detection project.</li>
+        <li><strong>NPTEL:</strong> The Joy of Computing using Python — Elite + Silver; 81% score.</li>
+        <li><strong>Sports:</strong> Second prize in a school district-level handball competition; school cricket team member.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
